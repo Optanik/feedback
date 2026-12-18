@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest something Optanik should do
+labels: [idea]
+body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options: [Optanik (RMM), Optanik Support (ticketing), Optanik Keyring, OptaMeet, Desktop or mobile apps, API / MCP]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job or problem, not the solution. e.g. "Every Monday I check which laptops missed patches."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+  - type: input
+    id: size
+    attributes:
+      label: Roughly how many computers or users?
+      placeholder: e.g. homelab with 8 machines, MSP with 40 clients

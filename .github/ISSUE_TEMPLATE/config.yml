@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Something is broken in my workspace
+    url: https://app.optaniksupport.com/optanik
+    about: Private support, so we can look at your account
+  - name: Questions and tips
+    url: https://github.com/Optanik/feedback/discussions
+    about: Ask the community and the Optanik team
